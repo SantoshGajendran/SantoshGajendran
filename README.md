@@ -98,7 +98,7 @@ Multi-provider routing, local serving with Ollama and QLoRA fine-tuning.
 
 <div align="center">
 <img src="https://github-readme-stats.vercel.app/api?username=SantoshGajendran&show_icons=true&theme=dark&hide_border=true&title_color=FFD700&icon_color=FFD700" height="165" alt="GitHub stats"/>
-<img src="https://streak-stats.demolab.com/?user=SantoshGajendran&theme=dark&hide_border=true&ring=FFD700&fire=FFD700" height="165" alt="GitHub streak"/>
+<img src="https://github-stats-extended.vercel.app/api?username=SantoshGajendran&show_icons=true&theme=dark&hide_border=true&title_color=FFD700&icon_color=FFD700" height="165" alt="GitHub stats"/>
 
 <img src="https://raw.githubusercontent.com/SantoshGajendran/SantoshGajendran/output/github-contribution-grid-snake-dark.svg" width="95%" alt="Contribution snake"/>
 </div>
