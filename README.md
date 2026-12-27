@@ -26,40 +26,67 @@ flowchart LR
     A -. remember .-> M
 ```
 
+<table>
+<tr>
+<td width="50%" valign="top">
+<img src="./assets/agents.svg" width="100%" alt="AI Agents: Plan · Use tools · Self-correct"/>
 <details>
-<summary><b>▶ Run module: AI agents</b></summary>
+<summary><code>▶ inspect</code></summary>
 <br/>
-Planning, tool use, self-correction and multi-agent orchestration.
+Single-agent workflows and multi-agent control planes that route tasks across tools and services.
 </details>
-
+</td>
+<td width="50%" valign="top">
+<img src="./assets/memory.svg" width="100%" alt="Agent Memory: Long-term · Episodic · Recall"/>
 <details>
-<summary><b>▶ Run module: Agent memory</b></summary>
+<summary><code>▶ inspect</code></summary>
 <br/>
-Long-term and episodic memory with retrieval-augmented recall.
+Context that carries across sessions, so an agent knows what it has done before.
 </details>
-
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<img src="./assets/rag.svg" width="100%" alt="RAG Pipelines: Chunk · Embed · Search · Re-rank"/>
 <details>
-<summary><b>▶ Run module: RAG pipelines</b></summary>
+<summary><code>▶ inspect</code></summary>
 <br/>
-Chunking, embeddings, hybrid search and re-ranking for domain-specific corpora.
+End-to-end retrieval tuned for domain-specific corpora.
 </details>
-
+</td>
+<td width="50%" valign="top">
+<img src="./assets/llm.svg" width="100%" alt="LLM Engineering: Route · Failover · Fine-tune"/>
 <details>
-<summary><b>▶ Run module: LLM engineering</b></summary>
+<summary><code>▶ inspect</code></summary>
 <br/>
-Multi-provider routing with failover, Ollama serving and QLoRA fine-tuning.
+Multi-provider routing, local serving with Ollama and QLoRA fine-tuning.
 </details>
+</td>
+</tr>
+</table>
 
 ## 🚀 Mission files
 
-<!-- Add one line under each project: the problem it solves and its stack. -->
+<!-- Card text lives in assets/*.svg -->
 
-| Mission | Open |
-|---|---|
-| 🛰️ field-service-app | [Enter →](https://github.com/SantoshGajendran/field-service-app) |
-| 📋 project-tracker | [Enter →](https://github.com/SantoshGajendran/project-tracker) |
-| 📦 DropDash | [Enter →](https://github.com/SantoshGajendran/DropDash) |
-| ✨ ArcPrompts | [Enter →](https://github.com/SantoshGajendran/ArcPrompts) |
+<table>
+<tr>
+<td width="50%">
+<a href="https://github.com/SantoshGajendran/field-service-app"><img src="./assets/field-service-app.svg" width="100%" alt="field-service-app"/></a>
+</td>
+<td width="50%">
+<a href="https://github.com/SantoshGajendran/project-tracker"><img src="./assets/project-tracker.svg" width="100%" alt="project-tracker"/></a>
+</td>
+</tr>
+<tr>
+<td width="50%">
+<a href="https://github.com/SantoshGajendran/DropDash"><img src="./assets/DropDash.svg" width="100%" alt="DropDash"/></a>
+</td>
+<td width="50%">
+<a href="https://github.com/SantoshGajendran/ArcPrompts"><img src="./assets/ArcPrompts.svg" width="100%" alt="ArcPrompts"/></a>
+</td>
+</tr>
+</table>
 
 ## 🦾 The suit
 
